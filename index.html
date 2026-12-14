@@ -233,5 +233,13 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
  <a class="btn btn-pink" href="https://order.theblushcabin.com/diet/?trial">Cuba percuma</a>
  <a class="btn btn-ghost" href="#harga">Harga</a>
 </nav>
+<script>
+/* Link DS: makanmolek.my/?ds=KOD -> semua butang trial bawa kod DS, butang beli direct ditukar ke trial (di situ butang order WhatsApp DS). */
+(function(){try{var q=new URLSearchParams(location.search),d=(q.get('ds')||'').trim().toUpperCase().replace(/^BDS-/,'');
+if(/^[A-Z0-9-]{2,30}$/.test(d))localStorage.setItem('mm_ds',d);else d=localStorage.getItem('mm_ds')||'';
+if(!d)return;var t='https://order.theblushcabin.com/diet/?trial=1&ds='+encodeURIComponent(d);
+document.querySelectorAll('a[href*="/diet/?trial"]').forEach(function(a){a.href=t});
+document.querySelectorAll('a[href*="product.php"]').forEach(function(a){a.href=t;a.textContent='Cuba dulu & order melalui agen'});}catch(e){}})();
+</script>
 </body>
 </html>
