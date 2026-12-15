@@ -123,7 +123,19 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
 .ed .btn{margin-top:auto}
 .ed.reset .btn-pink{background:var(--green);box-shadow:0 10px 24px rgba(14,74,28,.25)}
 .inside{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;margin:36px auto 0;max-width:1040px;-webkit-overflow-scrolling:touch}
-.inside img{flex:none;width:72%;max-width:300px;border-radius:18px;scroll-snap-align:center;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.inside .pg{flex:none;width:62%;max-width:250px;scroll-snap-align:center;background:#fff;border:0;border-radius:18px;padding:10px 10px 14px;box-shadow:0 6px 18px rgba(0,0,0,.1);text-align:left;font:inherit;cursor:zoom-in;color:inherit}
+.inside .pg img{width:100%;max-width:none;border-radius:8px;box-shadow:none;border:1px solid #f1e4ea;margin-bottom:10px}
+.inside .pg b{display:block;color:var(--green);font-size:16px}
+.inside .pg span{display:block;color:var(--muted);font-size:13px;line-height:1.4}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(20,10,15,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 12px 16px;color:#fff;text-align:center}
+.lb[hidden]{display:none}
+.lbs{flex:1;width:100%;overflow:auto;display:flex;align-items:center;justify-content:center;-webkit-overflow-scrolling:touch}
+.lbs img{max-height:100%;max-width:100%;width:auto;border-radius:6px;cursor:zoom-in;background:#fff}
+.lb.z .lbs{display:block}
+.lb.z .lbs img{max-width:none;max-height:none;width:200%;cursor:zoom-out}
+.lb p{margin:10px 0 2px;font-weight:600;font-size:15px}
+.lb small{opacity:.7;font-size:12px}
+.lbx{position:absolute;top:10px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:20px;cursor:pointer}
 .hint{font-size:13px;color:var(--muted);text-align:center;margin:0}
 .cmp{max-width:820px;margin:40px auto 0;background:var(--cream);border-radius:var(--r);padding:8px 6px;overflow-x:auto}
 .cmp table{width:100%;border-collapse:collapse;font-size:15px}
@@ -138,8 +150,7 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
 .p .btn-green{background:var(--green);color:#fff}
 @media (min-width:820px){
  .eds{grid-template-columns:1fr 1fr}
- .inside img{width:260px}
- .hero{padding:70px 0 0}
+  .hero{padding:70px 0 0}
  .hero .wrap{grid-template-columns:1.05fr .95fr}
  .hero-art{min-height:620px}
  .hero-art .phone{max-width:300px;width:56%}
@@ -231,14 +242,19 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
   </div>
  </div>
  <div class="center" style="margin-top:44px"><h3 style="color:var(--green);font-size:24px;margin:0 0 6px">Jom selak dalam planner</h3></div>
+ <p class="hint" style="margin-top:-4px">Tekan mana-mana muka untuk besarkan. Contoh dari edisi GLOW, RESET isi sama dalam warna hijau.</p>
  <div class="inside" aria-label="Contoh muka dalam planner">
-  <img src="assets/planner/dalam-2.webp" alt="90 muka harian: mood, air, tidur, makan, gerak badan, small win" width="640" height="800" loading="lazy">
-  <img src="assets/planner/dalam-3.webp" alt="Semakan mingguan setiap 7 hari" width="640" height="800" loading="lazy">
-  <img src="assets/planner/dalam-4.webp" alt="Habit tracker 30 hari dan refleksi bulanan" width="640" height="800" loading="lazy">
-  <img src="assets/planner/dalam-5.webp" alt="17 panduan ringkas: pinggan sihat, IF dan lain-lain" width="640" height="800" loading="lazy">
-  <img src="assets/planner/dalam-6.webp" alt="Scan QR dalam planner untuk buka app Makan Molek" width="640" height="800" loading="lazy">
+  <button class="pg" type="button" data-full="assets/planner/muka-028.webp" data-cap="Muka harian: Mood, air, tidur, makan, gerak badan & small win. 90 muka."><img src="assets/planner/muka-028.webp" alt="Muka harian" width="991" height="1406" loading="lazy"><b>Muka harian</b><span>Mood, air, tidur, makan, gerak badan & small win. 90 muka.</span></button>
+  <button class="pg" type="button" data-full="assets/planner/muka-027.webp" data-cap="Plan menu & barang: Rancang menu seminggu dan senarai barang dapur."><img src="assets/planner/muka-027.webp" alt="Plan menu & barang" width="991" height="1406" loading="lazy"><b>Plan menu & barang</b><span>Rancang menu seminggu dan senarai barang dapur.</span></button>
+  <button class="pg" type="button" data-full="assets/planner/muka-035.webp" data-cap="Semakan mingguan: 13 kali review: apa jadi, apa susah, fokus minggu depan."><img src="assets/planner/muka-035.webp" alt="Semakan mingguan" width="991" height="1406" loading="lazy"><b>Semakan mingguan</b><span>13 kali review: apa jadi, apa susah, fokus minggu depan.</span></button>
+  <button class="pg" type="button" data-full="assets/planner/muka-062.webp" data-cap="Habit tracker: Tick habit 30 hari, nampak konsisten atau tak."><img src="assets/planner/muka-062.webp" alt="Habit tracker" width="991" height="1406" loading="lazy"><b>Habit tracker</b><span>Tick habit 30 hari, nampak konsisten atau tak.</span></button>
+  <button class="pg" type="button" data-full="assets/planner/muka-063.webp" data-cap="Refleksi bulanan: Berat, ukuran, mood dan apa nak kekalkan bulan depan."><img src="assets/planner/muka-063.webp" alt="Refleksi bulanan" width="991" height="1406" loading="lazy"><b>Refleksi bulanan</b><span>Berat, ukuran, mood dan apa nak kekalkan bulan depan.</span></button>
+  <button class="pg" type="button" data-full="assets/planner/muka-010.webp" data-cap="Panduan pinggan sihat: Antara 17 panduan ringkas dalam planner."><img src="assets/planner/muka-010.webp" alt="Panduan pinggan sihat" width="991" height="1406" loading="lazy"><b>Panduan pinggan sihat</b><span>Antara 17 panduan ringkas dalam planner.</span></button>
+  <button class="pg" type="button" data-full="assets/planner/muka-015.webp" data-cap="Panduan IF: Intermittent fasting (pilihan) dengan jadual mudah."><img src="assets/planner/muka-015.webp" alt="Panduan IF" width="991" height="1406" loading="lazy"><b>Panduan IF</b><span>Intermittent fasting (pilihan) dengan jadual mudah.</span></button>
+  <button class="pg" type="button" data-full="assets/planner/muka-003.webp" data-cap="Cara guna + QR app: Scan QR, app Makan Molek terus buka."><img src="assets/planner/muka-003.webp" alt="Cara guna + QR app" width="991" height="1406" loading="lazy"><b>Cara guna + QR app</b><span>Scan QR, app Makan Molek terus buka.</span></button>
  </div>
  <p class="hint">Leret ke tepi untuk tengok lagi →</p>
+ <div class="lb" id="lb" hidden><button class="lbx" type="button" aria-label="Tutup">✕</button><div class="lbs"><img id="lbi" alt=""></div><p id="lbc"></p><small>Tekan gambar untuk zoom lagi</small></div>
  <div class="cmp"><table>
   <tr><th></th><th>App<br>RM29</th><th class="hl">Bundle<br>RM49</th></tr>
   <tr><td>100 resepi diet rasa Malaysia</td><td class="y">✓</td><td class="y hl">✓</td></tr>
@@ -307,6 +323,15 @@ if(/^[A-Z0-9-]{2,30}$/.test(d))localStorage.setItem('mm_ds',d);else d=localStora
 if(!d)return;var t='https://order.theblushcabin.com/diet/?trial=1&ds='+encodeURIComponent(d);
 document.querySelectorAll('a[href*="/diet/?trial"]').forEach(function(a){a.href=t});
 document.querySelectorAll('a[href*="product.php"]').forEach(function(a){a.href=t;a.textContent='Cuba dulu & order melalui agen'});}catch(e){}})();
+</script>
+<script>
+(function(){var lb=document.getElementById('lb'),im=document.getElementById('lbi'),cp=document.getElementById('lbc');
+function close(){lb.hidden=true;lb.classList.remove('z');document.body.style.overflow=''}
+document.querySelectorAll('.inside .pg').forEach(function(b){b.addEventListener('click',function(){im.src=b.dataset.full;im.alt=b.dataset.cap;cp.textContent=b.dataset.cap;lb.hidden=false;document.body.style.overflow='hidden'})});
+im.addEventListener('click',function(e){e.stopPropagation();lb.classList.toggle('z')});
+lb.querySelector('.lbx').addEventListener('click',close);
+lb.addEventListener('click',function(e){if(e.target===lb)close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close()});})();
 </script>
 </body>
 </html>
