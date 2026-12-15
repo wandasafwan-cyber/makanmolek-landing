@@ -109,7 +109,36 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
 /* sticky mobile cta */
 .mcta{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;gap:8px;padding:8px;background:#fff;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
 .mcta .btn{flex:1;padding:12px 10px;min-height:46px;font-size:15px}
+/* planner */
+.planner{background:#fff}
+.eds{display:grid;gap:18px;max-width:900px;margin:0 auto}
+.ed{border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(14,74,28,.08)}
+.ed.glow{background:var(--pink-soft)}
+.ed.reset{background:#e8f5d9}
+.ed .tx{padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
+.ed h3{margin:0;font-size:22px;color:var(--green)}
+.ed .who{font-weight:600;color:var(--pink);margin:0}
+.ed.reset .who{color:var(--olive)}
+.ed p{margin:0;color:var(--muted);font-size:15px}
+.ed .btn{margin-top:auto}
+.ed.reset .btn-pink{background:var(--green);box-shadow:0 10px 24px rgba(14,74,28,.25)}
+.inside{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;margin:36px auto 0;max-width:1040px;-webkit-overflow-scrolling:touch}
+.inside img{flex:none;width:72%;max-width:300px;border-radius:18px;scroll-snap-align:center;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.hint{font-size:13px;color:var(--muted);text-align:center;margin:0}
+.cmp{max-width:820px;margin:40px auto 0;background:var(--cream);border-radius:var(--r);padding:8px 6px;overflow-x:auto}
+.cmp table{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{padding:11px 12px;text-align:center;border-bottom:1px solid rgba(14,74,28,.08)}
+.cmp th{color:var(--green);font-size:15px}
+.cmp td:first-child,.cmp th:first-child{text-align:left;color:var(--ink)}
+.cmp tr:last-child td{border-bottom:0}
+.cmp .y{color:var(--olive);font-weight:800}
+.cmp .n{color:#b9b4ab}
+.cmp .hl{background:rgba(214,10,94,.06);font-weight:700}
+.p .two{display:grid;gap:10px}
+.p .btn-green{background:var(--green);color:#fff}
 @media (min-width:820px){
+ .eds{grid-template-columns:1fr 1fr}
+ .inside img{width:260px}
  .hero{padding:70px 0 0}
  .hero .wrap{grid-template-columns:1.05fr .95fr}
  .hero-art{min-height:620px}
@@ -187,6 +216,42 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
  </div>
 </div></section>
 
+<section class="planner" id="planner"><div class="wrap">
+ <div class="center"><span class="tag">Baru · Pre-order</span><h2 style="margin-top:14px">App bagi menu. Planner buat kau konsisten.</h2><p class="sub">Planner fizikal A5, 150 muka, untuk 90 hari. Tulis 5 hingga 10 minit sehari. Pos bermula Januari 2027, app boleh guna terus hari ini.</p></div>
+ <div class="eds">
+  <div class="ed glow">
+   <img src="assets/planner/glow.webp" alt="Bundle GLOW: planner Glow Journey, app Makan Molek dan pita ukur" width="720" height="720" loading="lazy">
+   <div class="tx"><h3>GLOW Journey</h3><p class="who">Edisi wanita · rona pink</p><p>Untuk kau yang nak jaga makan sambil jaga diri: mood, tidur, air dan small win harian.</p>
+   <a class="btn btn-pink" href="https://order.theblushcabin.com/product.php?product=simple_09d2f63df5a43118">Pre-order GLOW · RM49</a></div>
+  </div>
+  <div class="ed reset">
+   <img src="assets/planner/reset.webp" alt="Bundle RESET: planner Reset Journey, app Makan Molek dan pita ukur" width="720" height="720" loading="lazy">
+   <div class="tx"><h3>RESET Journey</h3><p class="who">Edisi universal · lelaki &amp; wanita</p><p>Rekaan hijau yang neutral. Sesuai untuk suami, ayah atau sesiapa yang nak mula semula.</p>
+   <a class="btn btn-pink" href="https://order.theblushcabin.com/product.php?product=simple_205eedf3da1dcba4">Pre-order RESET · RM49</a></div>
+  </div>
+ </div>
+ <div class="center" style="margin-top:44px"><h3 style="color:var(--green);font-size:24px;margin:0 0 6px">Jom selak dalam planner</h3></div>
+ <div class="inside" aria-label="Contoh muka dalam planner">
+  <img src="assets/planner/dalam-2.webp" alt="90 muka harian: mood, air, tidur, makan, gerak badan, small win" width="640" height="800" loading="lazy">
+  <img src="assets/planner/dalam-3.webp" alt="Semakan mingguan setiap 7 hari" width="640" height="800" loading="lazy">
+  <img src="assets/planner/dalam-4.webp" alt="Habit tracker 30 hari dan refleksi bulanan" width="640" height="800" loading="lazy">
+  <img src="assets/planner/dalam-5.webp" alt="17 panduan ringkas: pinggan sihat, IF dan lain-lain" width="640" height="800" loading="lazy">
+  <img src="assets/planner/dalam-6.webp" alt="Scan QR dalam planner untuk buka app Makan Molek" width="640" height="800" loading="lazy">
+ </div>
+ <p class="hint">Leret ke tepi untuk tengok lagi →</p>
+ <div class="cmp"><table>
+  <tr><th></th><th>App<br>RM29</th><th class="hl">Bundle<br>RM49</th></tr>
+  <tr><td>100 resepi diet rasa Malaysia</td><td class="y">✓</td><td class="y hl">✓</td></tr>
+  <tr><td>Plan 7 hari &amp; senarai barang auto</td><td class="y">✓</td><td class="y hl">✓</td></tr>
+  <tr><td>Timer Intermittent Fasting</td><td class="y">✓</td><td class="y hl">✓</td></tr>
+  <tr><td>Planner A5 90 hari (150 muka)</td><td class="n">–</td><td class="y hl">✓</td></tr>
+  <tr><td>Habit tracker &amp; semakan mingguan</td><td class="n">–</td><td class="y hl">✓</td></tr>
+  <tr><td>17 panduan ringkas</td><td class="n">–</td><td class="y hl">✓</td></tr>
+  <tr><td>Pita ukur percuma</td><td class="n">–</td><td class="y hl">✓</td></tr>
+ </table></div>
+ <p class="hint" style="margin-top:12px">Tambah RM20 sahaja untuk planner fizikal + pita ukur.</p>
+</div></section>
+
 <section id="harga"><div class="wrap">
  <div class="center"><h2>Harga</h2><p class="sub">Bayar sekali, guna terus</p></div>
  <div class="prices">
@@ -200,8 +265,8 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
    <span class="ribbon">Pre-order · Paling berbaloi</span>
    <h3>Bundle Planner + App</h3>
    <div class="amt">RM49</div>
-   <ul><li>Semua dalam App, akses terus hari ini</li><li>Planner fizikal (pos bermula Januari 2027)</li><li>Percuma pita ukur</li></ul>
-   <a class="btn btn-pink" href="https://order.theblushcabin.com/product.php?product=simple_09d2f63df5a43118">Pre-order bundle</a>
+   <ul><li>Semua dalam App, akses terus hari ini</li><li>Planner A5 90 hari, 150 muka (pos bermula Januari 2027)</li><li>Pilih edisi GLOW (wanita) atau RESET (universal)</li><li>Percuma pita ukur</li></ul>
+   <div class="two"><a class="btn btn-pink" href="https://order.theblushcabin.com/product.php?product=simple_09d2f63df5a43118">Pre-order GLOW</a><a class="btn btn-green" href="https://order.theblushcabin.com/product.php?product=simple_205eedf3da1dcba4">Pre-order RESET</a></div>
   </div>
  </div>
  <div class="free"><b>Belum pasti? Cuba 3 hari dulu, percuma.</b><a class="btn btn-lime" href="https://order.theblushcabin.com/diet/?trial">Cuba percuma</a></div>
@@ -214,6 +279,8 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
  <details><summary>Satu pembelian boleh guna berapa phone?</summary><p>Satu kod akses boleh digunakan pada 3 device.</p></details>
  <details><summary>Saya tak buat keto. Sesuai tak?</summary><p>Sesuai. Selain keto ada Low Carb No Sugar, High Protein dan Pinggan Sihat Malaysia untuk beginner.</p></details>
  <details><summary>Macam mana dapat kod akses?</summary><p>Selepas pembelian, kod akses dihantar melalui email. Kod juga ada dalam planner (scan QR) jika anda beli bundle. Masukkan kod di skrin "Masuk ke dapur anda" dalam app.</p></details>
+ <details><summary>Bila planner sampai kalau saya pre-order bundle?</summary><p>Akses app diberi terus selepas bayaran. Planner fizikal mula dipos Januari 2027, ikut turutan tempahan. Order awal, dapat dulu.</p></details>
+ <details><summary>Apa beza GLOW dengan RESET?</summary><p>Isi kandungan sama. GLOW rekaan pink untuk wanita, RESET rekaan hijau yang sesuai untuk lelaki dan wanita.</p></details>
 </div></section>
 
 <section class="final"><div class="wrap">
