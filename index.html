@@ -136,6 +136,11 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
 .lb p{margin:10px 0 2px;font-weight:600;font-size:15px}
 .lb small{opacity:.7;font-size:12px}
 .lbx{position:absolute;top:10px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:20px;cursor:pointer}
+.edtabs{display:flex;justify-content:center;gap:8px;margin:16px 0 0}
+.edtabs button{font:inherit;font-weight:700;font-size:15px;padding:10px 20px;border-radius:999px;border:2px solid var(--pink);background:#fff;color:var(--pink);cursor:pointer;min-height:44px}
+.edtabs button.on{background:var(--pink);color:#fff}
+.edtabs button[data-ed=reset]{border-color:var(--green);color:var(--green)}
+.edtabs button[data-ed=reset].on{background:var(--green);color:#fff}
 .hint{font-size:13px;color:var(--muted);text-align:center;margin:0}
 .cmp{max-width:820px;margin:40px auto 0;background:var(--cream);border-radius:var(--r);padding:8px 6px;overflow-x:auto}
 .cmp table{width:100%;border-collapse:collapse;font-size:15px}
@@ -242,7 +247,8 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
   </div>
  </div>
  <div class="center" style="margin-top:44px"><h3 style="color:var(--green);font-size:24px;margin:0 0 6px">Jom selak dalam planner</h3></div>
- <p class="hint" style="margin-top:-4px">Tekan mana-mana muka untuk besarkan. Contoh dari edisi GLOW, RESET isi sama dalam warna hijau.</p>
+ <p class="hint" style="margin-top:-4px">Tekan mana-mana muka untuk besarkan.</p>
+ <div class="edtabs" role="tablist"><button type="button" class="on" data-ed="muka">GLOW · pink</button><button type="button" data-ed="reset">RESET · hijau</button></div>
  <div class="inside" aria-label="Contoh muka dalam planner">
   <button class="pg" type="button" data-full="assets/planner/muka-028.webp" data-cap="Muka harian: Mood, air, tidur, makan, gerak badan & small win. 90 muka."><img src="assets/planner/muka-028.webp" alt="Muka harian" width="991" height="1406" loading="lazy"><b>Muka harian</b><span>Mood, air, tidur, makan, gerak badan & small win. 90 muka.</span></button>
   <button class="pg" type="button" data-full="assets/planner/muka-027.webp" data-cap="Plan menu & barang: Rancang menu seminggu dan senarai barang dapur."><img src="assets/planner/muka-027.webp" alt="Plan menu & barang" width="991" height="1406" loading="lazy"><b>Plan menu & barang</b><span>Rancang menu seminggu dan senarai barang dapur.</span></button>
@@ -331,6 +337,7 @@ document.querySelectorAll('.inside .pg').forEach(function(b){b.addEventListener(
 im.addEventListener('click',function(e){e.stopPropagation();lb.classList.toggle('z')});
 lb.querySelector('.lbx').addEventListener('click',close);
 lb.addEventListener('click',function(e){if(e.target===lb)close()});
+document.querySelectorAll('.edtabs button').forEach(function(t){t.addEventListener('click',function(){var ed=t.dataset.ed;document.querySelectorAll('.edtabs button').forEach(function(x){x.classList.toggle('on',x===t)});document.querySelectorAll('.inside .pg').forEach(function(b){var s=b.dataset.full.replace(/(muka|reset)-/,ed+'-');b.dataset.full=s;b.querySelector('img').src=s});var sc=document.querySelector('.inside');sc.scrollLeft=0;})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close()});})();
 </script>
 </body>
