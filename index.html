@@ -153,6 +153,9 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
 .cmp .hl{background:rgba(214,10,94,.06);font-weight:700}
 .p .two{display:grid;gap:10px}
 .p .btn-green{background:var(--green);color:#fff}
+.p.dig{border-color:var(--green)}
+.p.dig .ribbon{background:var(--green)}
+.p .note{margin:-10px 0 16px;font-size:13px;color:var(--muted)}
 @media (min-width:820px){
  .eds{grid-template-columns:1fr 1fr}
   .hero{padding:70px 0 0}
@@ -161,7 +164,7 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
  .hero-art .phone{max-width:300px;width:56%}
  .grid{grid-template-columns:repeat(3,1fr)}
  .steps{grid-template-columns:1fr 1fr}
- .prices{grid-template-columns:1fr 1fr}
+ .prices{grid-template-columns:repeat(3,1fr);max-width:1060px}
  .mcta{display:none}
  footer{padding-bottom:30px}
 }
@@ -264,16 +267,16 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
  <p class="hint">Leret ke tepi untuk tengok lagi →</p>
  <div class="lb" id="lb" hidden><button class="lbx" type="button" aria-label="Tutup">✕</button><div class="lbs"><img id="lbi" alt=""></div><p id="lbc"></p><small>Tekan gambar untuk zoom lagi</small></div>
  <div class="cmp"><table>
-  <tr><th></th><th>App<br>RM29</th><th class="hl">Bundle<br>RM49</th></tr>
-  <tr><td>100 resepi diet rasa Malaysia</td><td class="y">✓</td><td class="y hl">✓</td></tr>
-  <tr><td>Plan 7 hari &amp; senarai barang auto</td><td class="y">✓</td><td class="y hl">✓</td></tr>
-  <tr><td>Timer Intermittent Fasting</td><td class="y">✓</td><td class="y hl">✓</td></tr>
-  <tr><td>Planner A5 90 hari (150 muka)</td><td class="n">–</td><td class="y hl">✓</td></tr>
-  <tr><td>Habit tracker &amp; semakan mingguan</td><td class="n">–</td><td class="y hl">✓</td></tr>
-  <tr><td>17 panduan ringkas</td><td class="n">–</td><td class="y hl">✓</td></tr>
-  <tr><td>Pita ukur percuma</td><td class="n">–</td><td class="y hl">✓</td></tr>
+  <tr><th></th><th>App<br>RM29</th><th>Combo digital<br>RM39</th><th class="hl">Bundle<br>RM49</th></tr>
+  <tr><td>100 resepi diet rasa Malaysia</td><td class="y">✓</td><td class="y">✓</td><td class="y hl">✓</td></tr>
+  <tr><td>Plan 7 hari &amp; senarai barang auto</td><td class="y">✓</td><td class="y">✓</td><td class="y hl">✓</td></tr>
+  <tr><td>Timer Intermittent Fasting</td><td class="y">✓</td><td class="y">✓</td><td class="y hl">✓</td></tr>
+  <tr><td>Planner 90 hari</td><td class="n">–</td><td class="y">Digital<br><small>tablet</small></td><td class="y hl">Fizikal A5<br><small>150 muka</small></td></tr>
+  <tr><td>Habit tracker &amp; semakan mingguan</td><td class="n">–</td><td class="y">✓</td><td class="y hl">✓</td></tr>
+  <tr><td>17 panduan ringkas</td><td class="n">–</td><td class="y">✓</td><td class="y hl">✓</td></tr>
+  <tr><td>Pita ukur percuma</td><td class="n">–</td><td class="n">–</td><td class="y hl">✓</td></tr>
  </table></div>
- <p class="hint" style="margin-top:12px">Tambah RM20 sahaja untuk planner fizikal + pita ukur.</p>
+ <p class="hint" style="margin-top:12px">Tambah RM10 untuk planner digital, atau RM20 untuk planner fizikal + pita ukur.</p>
 </div></section>
 
 <section id="harga"><div class="wrap">
@@ -284,6 +287,14 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
    <div class="amt">RM29</div>
    <ul><li>100 resepi, 6 jenis diet</li><li>Plan 7 hari &amp; senarai barang auto</li><li>Timer Intermittent Fasting</li><li>Guna di 3 device</li></ul>
    <a class="btn btn-ghost" href="https://order.theblushcabin.com/product.php?product=simple_7017498a4ed8eea8">Beli app</a>
+  </div>
+  <div class="p dig">
+   <span class="ribbon">Digital · Tiada pos</span>
+   <h3>Combo Planner Digital + App</h3>
+   <div class="amt">RM39</div>
+   <ul><li>Semua dalam App, akses terus hari ini</li><li>Planner digital 90 hari untuk tablet (GoodNotes / Notability)</li><li>173 muka, tab sisi boleh tekan</li><li>Link download terus ke email</li></ul>
+   <p class="note">Pilih edisi GLOW (wanita) atau RESET (universal)</p>
+   <div class="two"><a class="btn btn-pink" href="https://order.theblushcabin.com/product.php?product=simple_917ecc3d6efc83ac">Beli GLOW digital</a><a class="btn btn-green" href="https://order.theblushcabin.com/product.php?product=simple_603c9b19fede9044">Beli RESET digital</a></div>
   </div>
   <div class="p best">
    <span class="ribbon">Pre-order · Paling berbaloi</span>
@@ -302,8 +313,9 @@ footer img{height:26px;width:auto;margin:0 auto 10px}
  <details><summary>Boleh guna tanpa internet?</summary><p>Boleh. Selepas dibuka kali pertama, menu dan resepi disimpan dalam phone, jadi masih boleh dibuka masa line lemah.</p></details>
  <details><summary>Satu pembelian boleh guna berapa phone?</summary><p>Satu kod akses boleh digunakan pada 3 device.</p></details>
  <details><summary>Saya tak buat keto. Sesuai tak?</summary><p>Sesuai. Selain keto ada Low Carb No Sugar, High Protein dan Pinggan Sihat Malaysia untuk beginner.</p></details>
- <details><summary>Macam mana dapat kod akses?</summary><p>Selepas pembelian, kod akses dihantar melalui email. Kod juga ada dalam planner (scan QR) jika anda beli bundle. Masukkan kod di skrin "Masuk ke dapur anda" dalam app.</p></details>
+ <details><summary>Macam mana dapat kod akses?</summary><p>Selepas pembelian, kod akses dihantar melalui email. Kod juga ada dalam planner (scan QR) jika anda beli bundle. Kalau beli combo digital, kod app dan link download planner sampai dalam 2 email berasingan. Masukkan kod di skrin "Masuk ke dapur anda" dalam app.</p></details>
  <details><summary>Bila planner sampai kalau saya pre-order bundle?</summary><p>Akses app diberi terus selepas bayaran. Planner fizikal mula dipos Januari 2027, ikut turutan tempahan. Order awal, dapat dulu.</p></details>
+ <details><summary>Apa beza planner digital dengan fizikal?</summary><p>Isi 90 hari sama. Digital ialah fail PDF untuk tablet (GoodNotes / Notability), link download dihantar ke email dan tiada pos. Fizikal ialah buku A5 bercetak dengan pita ukur percuma, dipos bermula Januari 2027.</p></details>
  <details><summary>Apa beza GLOW dengan RESET?</summary><p>Isi kandungan sama. GLOW rekaan pink untuk wanita, RESET rekaan hijau yang sesuai untuk lelaki dan wanita.</p></details>
 </div></section>
 
